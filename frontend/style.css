@@ -1,0 +1,35 @@
+.score-ring {
+  width: 112px;
+  height: 112px;
+  border-radius: 9999px;
+  background: conic-gradient(#6366f1 0deg, #1e293b 0deg);
+  transition: background 0.4s ease;
+}
+
+.score-inner {
+  width: 90px;
+  height: 90px;
+  border-radius: 9999px;
+  background-color: #0f172a;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 9999px;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.badge-BACKGROUND { background-color: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+.badge-OBJECTIVE  { background-color: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+.badge-METHODS    { background-color: rgba(20, 184, 166, 0.15); color: #2dd4bf; border: 1px solid rgba(20, 184, 166, 0.3); }
+.badge-RESULTS    { background-color: rgba(34, 197, 94, 0.15);  color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.3); }
+.badge-CONCLUSIONS{ background-color: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
